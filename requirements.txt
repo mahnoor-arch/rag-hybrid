@@ -1,0 +1,5 @@
+sentence-transformers
+chromadb
+python-dotenv
+requests
+rank_bm25
